@@ -1,0 +1,5 @@
+-r ../requirements.txt
+matplotlib==3.11.2
+ipykernel==7.4.0
+notebook==7.7.0
+nbclient==0.11.0

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+/data/
+/india.html
+/india_prices.csv
+/india_paper.csv
+/india_test.csv
+/india.json
+/sp500.csv
+/research/sp500.csv
